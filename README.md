@@ -30,9 +30,6 @@
 ## 🛠️ 本地运行
 
 ```bash
-# 克隆项目
-cd financeProject
-
 # 安装依赖
 npm install
 
@@ -45,12 +42,6 @@ npm run build
 # 预览构建结果
 npm run preview
 ```
-
-## 🌍 部署到 GitHub Pages
-
-1. 在 GitHub 创建仓库并推送代码
-2. 项目已配置 `base: './'`，支持子路径部署
-3. 或使用命令：`npm run deploy`
 
 ## 📁 项目结构
 
@@ -90,6 +81,3 @@ financeProject/
 - **大屏可视化**：ECharts 深色主题数据看板，粒子动画背景
 - **交互反馈**：加载状态、表单验证、成功/错误提示
 
-## 📝 竞赛说明
-
-本项目为 [填写竞赛名称] 参赛作品，展示了跨境贸易领域的全链路数字化解决方案。
